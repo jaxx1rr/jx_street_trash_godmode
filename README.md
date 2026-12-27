@@ -24,7 +24,9 @@ All three options start enabled. Press the corresponding key on the numeric keyp
 
 The panel appears during a round while the game window has focus. The checkboxes show the current settings. If the panel stays hidden, try borderless or windowed mode.
 
-**God mode** can still be defeated by a hit or burst that depletes all your HP between refills. **Freeze time** is experimental. The timer may freeze on screen while the round still ends.
+**Freeze time** is experimental. The timer may freeze on screen while the round still ends.
+
+I tested it once because I made it for myself and I managed to board the heli....
 
 ## Uninstall
 
@@ -32,13 +34,8 @@ Close the game and remove `plugins/jx_street_trash_godmode.asi`.
 
 ## Build and test
 
-The [v1.6 release ZIP](release/JX_Street_Trash_III_Trainer_v1.6.zip) includes the compiled plugin and installation instructions. To build from source on Windows x64, run these commands from the repository root with Zig 0.14.1 in your PATH.
+The [v1.6 release ZIP](release/JX_Street_Trash_III_Trainer_v1.6.zip) includes the compiled plugin and installation instructions. 
 
-```powershell
-zig cc -O2 -shared src/jx_street_trash_godmode.c -luser32 -lgdi32 -o jx_street_trash_godmode.dll
-Copy-Item -LiteralPath jx_street_trash_godmode.dll -Destination plugins/jx_street_trash_godmode.asi
-zig cc -O2 src/test.c -luser32 -lgdi32 -o selftest.exe
-.\selftest.exe
-```
+To build from source you probably know what to do.....
 
-The self-test simulates health, upgrades, timer behavior, and hotkeys without starting the game.
+
